@@ -30,7 +30,7 @@ akaik@linux:~$ _
 
 Лёгкий локальный веб-интерфейс для управления своим компьютером с помощью ChatGPT Dot / Codex. Ubuntu GNOME Wayland проверен на реальном компьютере; Windows и macOS — экспериментальные адаптеры. MIT.
 
-[![FaraDesk](https://img.shields.io/badge/FaraDesk-v1.4-f3a9bb?style=flat-square)](https://github.com/AkaikFFT/Faradesk)
+[![FaraDesk](https://img.shields.io/badge/FaraDesk-v1.0-f3a9bb?style=flat-square)](https://github.com/AkaikFFT/Faradesk)
 
 > *«Не сожалей о своих поступках».*  
 > — Миямото Мусаси, [«Доккодо»](https://ja.wikisource.org/wiki/%E7%8D%A8%E8%A1%8C%E9%81%93), 1645.
