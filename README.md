@@ -1,11 +1,9 @@
 ![Akaik — Go, Linux, DevOps; animated night landscape](assets/banner-animated-en.gif)
 
-# Привет, я Akaik 🌸
+# Привет, я Akaik / Hi, I'm Akaik 🌸 
 
-*Студент · Go · Linux · DevOps.*
-
-Hi, I'm Akaik.  
-*Student · Go · Linux · DevOps.*
+*Студент · Go · Linux · DevOps.* / *Student · Go · Linux · DevOps.*
+ 
 
 ![Linux](https://img.shields.io/badge/Linux-17243a?style=flat-square&logo=linux&logoColor=ffd4d2)
 ![Ubuntu](https://img.shields.io/badge/Ubuntu-17243a?style=flat-square&logo=ubuntu&logoColor=f4a2b7)
@@ -23,7 +21,7 @@ linux / devops / automation
 akaik@linux:~$ _
 ```
 
-- **Linux** · *рабочее окружение, терминал и автоматизация рутины.*  
+- **Linux** · *рабочее окружение, терминал и автоматизация рутины.* 
   Working environments, the terminal and everyday automation.
 - **DevOps** · *от коммита до запуска: сборка, проверки и CI/CD.*  
   From commit to deployment: builds, checks and CI/CD.
@@ -34,8 +32,8 @@ akaik@linux:~$ _
 
 ### [FaraDesk](https://github.com/AkaikFFT/Faradesk)
 
-Лёгкий локальный веб-интерфейс для управления своим компьютером с помощью ChatGPT Dot / Codex. Ubuntu GNOME Wayland проверен на реальном компьютере; Windows и macOS — экспериментальные адаптеры. MIT.
-
+Лёгкий локальный веб-интерфейс для управления своим компьютером с помощью ChatGPT Dot / Codex. Ubuntu GNOME Wayland проверен на реальном компьютере; Windows и macOS — экспериментальные адаптеры. MIT.\
+---------------------------------------------------
 A lightweight local web interface for controlling your own computer via ChatGPT Dot / Codex. Tested on real Ubuntu GNOME Wayland hardware; Windows and macOS support is experimental. MIT.
 
 [![FaraDesk](https://img.shields.io/badge/FaraDesk-v1.0-f3a9bb?style=flat-square)](https://github.com/AkaikFFT/Faradesk)
