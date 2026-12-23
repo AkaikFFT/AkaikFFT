@@ -32,9 +32,9 @@ akaik@linux:~$ _
 
 ### [FaraDesk](https://github.com/AkaikFFT/Faradesk)
 
-Лёгкий локальный веб-интерфейс для управления своим компьютером с помощью ChatGPT Dot / Codex. Ubuntu GNOME Wayland проверен на реальном компьютере; Windows и macOS — экспериментальные адаптеры. MIT.\
+Лёгкий локальный веб-интерфейс для управления своим компьютером с помощью ChatGPT Dot / Codex. Ubuntu GNOME Wayland проверен на реальном компьютере; Windows и macOS — экспериментальные адаптеры. MIT.
+/A lightweight local web interface for controlling your own computer via ChatGPT Dot / Codex. Tested on real Ubuntu GNOME Wayland hardware; Windows and macOS support is experimental. MIT.
 ---------------------------------------------------
-A lightweight local web interface for controlling your own computer via ChatGPT Dot / Codex. Tested on real Ubuntu GNOME Wayland hardware; Windows and macOS support is experimental. MIT.
 
 [![FaraDesk](https://img.shields.io/badge/FaraDesk-v1.0-f3a9bb?style=flat-square)](https://github.com/AkaikFFT/Faradesk)
 
