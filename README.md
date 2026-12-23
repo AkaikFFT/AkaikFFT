@@ -2,7 +2,7 @@
 
 # Привет, я Akaik / Hi, I'm Akaik 🌸 
 
-*Студент · Go · Linux · DevOps.* / *Student · Go · Linux · DevOps.*
+*Студент / Student · Go · Linux · DevOps.* 
  
 
 ![Linux](https://img.shields.io/badge/Linux-17243a?style=flat-square&logo=linux&logoColor=ffd4d2)
