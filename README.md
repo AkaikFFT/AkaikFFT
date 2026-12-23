@@ -15,11 +15,6 @@
 
 ## Что мне интересно / Interests
 
-```text
-akaik@linux:~$ cat focus
-linux / devops / automation
-akaik@linux:~$ _
-```
 
 - **Linux** · *рабочее окружение, терминал и автоматизация рутины.* 
   Working environments, the terminal and everyday automation.
