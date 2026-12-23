@@ -1,4 +1,4 @@
-![Akaik — Linux, DevOps и локальные инструменты. Ночной город, сакура и терминал в аниме-стиле.](assets/banner-neutral.svg)
+![Akaik — Go, Linux, DevOps; анимированный ночной пейзаж / animated night landscape](assets/banner-animated.gif)
 
 # Привет, я Akaik 🌸
 
