@@ -4,8 +4,6 @@
 
 *Студент · Go · Linux · DevOps.*
 
-Создаю софт и локальные инструменты, пишу скрипты на Go. 
-
 ![Linux](https://img.shields.io/badge/Linux-17243a?style=flat-square&logo=linux&logoColor=ffd4d2)
 ![Ubuntu](https://img.shields.io/badge/Ubuntu-17243a?style=flat-square&logo=ubuntu&logoColor=f4a2b7)
 ![Python](https://img.shields.io/badge/Python-17243a?style=flat-square&logo=python&logoColor=ffd4d2)
