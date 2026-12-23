@@ -1,4 +1,4 @@
-![Akaik — Go, Linux, DevOps; animated night landscape](assets/banner-animated-en.gif)
+![Akaik — Go, Linux, DevOps; animated night landscape](assets/banner-sakura-wind.gif)
 
 # Привет, я Akaik / Hi, I'm Akaik 🌸 
 
