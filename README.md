@@ -23,12 +23,17 @@
 - **Локальные инструменты** · *небольшие утилиты для повседневных задач.*  
   Small local tools for everyday tasks.
 
-## Сейчас в разработке / Current project
+## Сейчас в разработке / Current projects
 
 ### [FaraDesk](https://github.com/AkaikFFT/Faradesk)
 
 Лёгкий локальный веб-интерфейс для управления своим компьютером с помощью ChatGPT Dot / Codex. Ubuntu GNOME Wayland проверен на реальном компьютере; Windows и macOS — экспериментальные адаптеры. MIT.
 / A lightweight local web interface for controlling your own computer via ChatGPT Dot / Codex. Tested on real Ubuntu GNOME Wayland hardware; Windows and macOS support is experimental. MIT.
+
+### FaraDesk 2 · In development
+
+Локальный MCP-мост для управления рабочим столом GNOME Wayland через ChatGPT Dot / Codex. Семантическое управление интерфейсом и дополнительный режим удалённого ввода по разрешению пользователя.
+/ A local MCP bridge for controlling the GNOME Wayland desktop via ChatGPT Dot / Codex. Semantic UI control with optional user-authorized remote input.
 
 ---------------------------------------------------
 
