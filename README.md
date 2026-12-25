@@ -34,6 +34,10 @@
 
 *В разработке / Currently in development.*
 
+### FaraChat
+
+*В разработке / Currently in development.*
+
 ---------------------------------------------------
 
 [![FaraDesk](https://img.shields.io/badge/FaraDesk-v1.0-f3a9bb?style=flat-square)](https://github.com/AkaikFFT/Faradesk)
